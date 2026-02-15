@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#0a0800"/>
+  <!-- Art deco geometric pattern -->
+  <!-- Radiating lines from center -->
+  <line x1="960" y1="540" x2="0" y2="0" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <line x1="960" y1="540" x2="480" y2="0" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <line x1="960" y1="540" x2="960" y2="0" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <line x1="960" y1="540" x2="1440" y2="0" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <line x1="960" y1="540" x2="1920" y2="0" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <line x1="960" y1="540" x2="0" y2="1080" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <line x1="960" y1="540" x2="480" y2="1080" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <line x1="960" y1="540" x2="960" y2="1080" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <line x1="960" y1="540" x2="1440" y2="1080" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <line x1="960" y1="540" x2="1920" y2="1080" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <line x1="960" y1="540" x2="0" y2="540" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <line x1="960" y1="540" x2="1920" y2="540" stroke="#ffd54f" stroke-width="2" opacity="0.06"/>
+  <!-- Concentric arcs -->
+  <circle cx="960" cy="540" r="200" fill="none" stroke="#ffb300" stroke-width="1.5" opacity="0.08"/>
+  <circle cx="960" cy="540" r="350" fill="none" stroke="#ffb300" stroke-width="1.5" opacity="0.06"/>
+  <circle cx="960" cy="540" r="500" fill="none" stroke="#ffb300" stroke-width="1.5" opacity="0.05"/>
+  <circle cx="960" cy="540" r="650" fill="none" stroke="#ffb300" stroke-width="1" opacity="0.04"/>
+  <!-- Center ornament -->
+  <circle cx="960" cy="540" r="80" fill="#ffb300" opacity="0.08"/>
+  <circle cx="960" cy="540" r="50" fill="#ffd54f" opacity="0.06"/>
+  <!-- Corner accents -->
+  <path d="M0 0 L150 0 L0 150Z" fill="#8d6e63" opacity="0.1"/>
+  <path d="M1920 0 L1770 0 L1920 150Z" fill="#8d6e63" opacity="0.1"/>
+  <path d="M0 1080 L150 1080 L0 930Z" fill="#8d6e63" opacity="0.1"/>
+  <path d="M1920 1080 L1770 1080 L1920 930Z" fill="#8d6e63" opacity="0.1"/>
+</svg>

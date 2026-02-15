@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#020020"/>
+  <!-- Moon -->
+  <circle cx="1500" cy="200" r="70" fill="#c5cae9" opacity="0.12"/>
+  <circle cx="1520" cy="185" r="60" fill="#020020" opacity="1"/>
+  <!-- Moon glow -->
+  <circle cx="1500" cy="200" r="150" fill="#7986cb" opacity="0.04"/>
+  <circle cx="1500" cy="200" r="250" fill="#5c6bc0" opacity="0.02"/>
+  <!-- Constellation lines -->
+  <g stroke="#7986cb" stroke-width="0.8" opacity="0.08">
+    <line x1="200" y1="150" x2="280" y2="200"/>
+    <line x1="280" y1="200" x2="350" y2="170"/>
+    <line x1="350" y1="170" x2="400" y2="220"/>
+    <line x1="400" y1="220" x2="380" y2="290"/>
+    <line x1="600" y1="100" x2="680" y2="140"/>
+    <line x1="680" y1="140" x2="720" y2="100"/>
+    <line x1="720" y1="100" x2="780" y2="130"/>
+    <line x1="900" y1="200" x2="950" y2="250"/>
+    <line x1="950" y1="250" x2="1020" y2="230"/>
+    <line x1="1020" y1="230" x2="1050" y2="280"/>
+  </g>
+  <!-- Stars -->
+  <circle cx="200" cy="150" r="2.5" fill="white" opacity="0.3"/>
+  <circle cx="280" cy="200" r="2" fill="white" opacity="0.25"/>
+  <circle cx="350" cy="170" r="2" fill="white" opacity="0.3"/>
+  <circle cx="400" cy="220" r="1.5" fill="white" opacity="0.2"/>
+  <circle cx="380" cy="290" r="2" fill="white" opacity="0.25"/>
+  <circle cx="600" cy="100" r="3" fill="white" opacity="0.35"/>
+  <circle cx="680" cy="140" r="2" fill="white" opacity="0.25"/>
+  <circle cx="720" cy="100" r="2" fill="white" opacity="0.3"/>
+  <circle cx="780" cy="130" r="1.5" fill="white" opacity="0.2"/>
+  <circle cx="900" cy="200" r="2.5" fill="white" opacity="0.3"/>
+  <circle cx="950" cy="250" r="2" fill="white" opacity="0.25"/>
+  <circle cx="1020" cy="230" r="2" fill="white" opacity="0.3"/>
+  <circle cx="1050" cy="280" r="1.5" fill="white" opacity="0.2"/>
+  <circle cx="100" cy="400" r="1.5" fill="white" opacity="0.15"/>
+  <circle cx="500" cy="350" r="1" fill="white" opacity="0.2"/>
+  <circle cx="1200" cy="100" r="2" fill="white" opacity="0.2"/>
+  <circle cx="1700" cy="350" r="1.5" fill="white" opacity="0.15"/>
+  <circle cx="1800" cy="120" r="1" fill="white" opacity="0.2"/>
+  <!-- Rolling hills silhouette -->
+  <path d="M0 850 Q200 780 500 820 Q800 860 1000 800 Q1200 740 1500 800 Q1700 840 1920 780 L1920 1080 L0 1080Z" fill="#0d0040" opacity="0.4"/>
+  <path d="M0 900 Q300 850 600 880 Q900 910 1100 860 Q1400 810 1700 870 Q1850 890 1920 860 L1920 1080 L0 1080Z" fill="#0a0030" opacity="0.3"/>
+</svg>

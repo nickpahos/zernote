@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#020502"/>
+  <!-- Circuit board traces -->
+  <g stroke="#00e676" stroke-width="1.5" fill="none" opacity="0.1">
+    <!-- Horizontal traces -->
+    <path d="M0 200 L300 200 L320 220 L500 220 L520 200 L800 200"/>
+    <path d="M400 400 L600 400 L620 380 L900 380 L920 400 L1200 400"/>
+    <path d="M200 600 L450 600 L470 620 L700 620 L720 600 L1000 600"/>
+    <path d="M600 800 L850 800 L870 780 L1100 780 L1120 800 L1500 800"/>
+    <path d="M1000 300 L1300 300 L1320 320 L1600 320 L1620 300 L1920 300"/>
+    <path d="M1100 500 L1350 500 L1370 480 L1650 480 L1670 500 L1920 500"/>
+    <path d="M800 700 L1050 700 L1070 720 L1350 720 L1370 700 L1700 700"/>
+    <path d="M0 900 L250 900 L270 880 L550 880 L570 900 L900 900"/>
+  </g>
+  <!-- Vertical traces -->
+  <g stroke="#76ff03" stroke-width="1" fill="none" opacity="0.07">
+    <path d="M300 0 L300 200 L280 220 L280 400"/>
+    <path d="M700 200 L700 400 L720 420 L720 600"/>
+    <path d="M1100 0 L1100 300 L1120 320 L1120 500"/>
+    <path d="M1500 300 L1500 500 L1480 520 L1480 800"/>
+    <path d="M500 600 L500 800 L520 820 L520 1080"/>
+    <path d="M1700 500 L1700 700 L1720 720 L1720 1080"/>
+  </g>
+  <!-- IC chip pads -->
+  <rect x="290" y="190" width="20" height="20" rx="2" fill="#00e676" opacity="0.12"/>
+  <rect x="690" y="390" width="20" height="20" rx="2" fill="#00e676" opacity="0.1"/>
+  <rect x="1090" y="290" width="20" height="20" rx="2" fill="#76ff03" opacity="0.08"/>
+  <rect x="1490" y="490" width="20" height="20" rx="2" fill="#00e676" opacity="0.1"/>
+  <rect x="490" y="590" width="20" height="20" rx="2" fill="#76ff03" opacity="0.12"/>
+  <rect x="1090" y="690" width="20" height="20" rx="2" fill="#00e676" opacity="0.08"/>
+  <!-- Glow spots at junctions -->
+  <circle cx="300" cy="200" r="15" fill="#00e676" opacity="0.06"/>
+  <circle cx="700" cy="400" r="15" fill="#76ff03" opacity="0.05"/>
+  <circle cx="1100" cy="300" r="15" fill="#00e676" opacity="0.06"/>
+  <circle cx="1500" cy="500" r="15" fill="#76ff03" opacity="0.05"/>
+  <circle cx="500" cy="600" r="15" fill="#00e676" opacity="0.06"/>
+</svg>

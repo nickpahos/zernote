@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#020e1a"/>
+  <!-- Deep waves -->
+  <path d="M-100 700 Q200 600 500 700 T1100 700 T1700 700 T2100 700 L2100 1100 L-100 1100Z" fill="#0d47a1" opacity="0.2"/>
+  <path d="M-100 750 Q300 650 600 750 T1200 750 T1800 750 T2100 750 L2100 1100 L-100 1100Z" fill="#1565c0" opacity="0.15"/>
+  <path d="M-100 800 Q250 720 550 800 T1150 800 T1750 800 T2100 800 L2100 1100 L-100 1100Z" fill="#1976d2" opacity="0.12"/>
+  <path d="M-100 850 Q350 780 650 850 T1250 850 T1850 850 T2100 850 L2100 1100 L-100 1100Z" fill="#1e88e5" opacity="0.1"/>
+  <!-- Light caustics -->
+  <ellipse cx="400" cy="400" rx="200" ry="80" fill="#4fc3f7" opacity="0.06" transform="rotate(-15 400 400)"/>
+  <ellipse cx="900" cy="300" rx="250" ry="100" fill="#29b6f6" opacity="0.05" transform="rotate(10 900 300)"/>
+  <ellipse cx="1400" cy="450" rx="180" ry="70" fill="#4fc3f7" opacity="0.04" transform="rotate(-8 1400 450)"/>
+  <!-- Bubbles -->
+  <circle cx="300" cy="600" r="30" fill="none" stroke="#4fc3f7" stroke-width="1" opacity="0.08"/>
+  <circle cx="800" cy="500" r="20" fill="none" stroke="#4fc3f7" stroke-width="1" opacity="0.06"/>
+  <circle cx="1300" cy="650" r="25" fill="none" stroke="#29b6f6" stroke-width="1" opacity="0.07"/>
+</svg>

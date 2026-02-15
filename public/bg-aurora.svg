@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#060612"/>
+  <!-- Aurora curtains -->
+  <path d="M0 400 Q200 100 400 350 Q600 50 800 300 Q1000 0 1200 250 Q1400 50 1600 300 Q1800 100 1920 350 L1920 600 Q1700 350 1500 550 Q1300 300 1100 500 Q900 250 700 500 Q500 300 300 550 Q100 350 0 600Z" fill="#00e676" opacity="0.15"/>
+  <path d="M0 450 Q250 200 500 400 Q750 100 1000 350 Q1250 50 1500 300 Q1750 150 1920 400 L1920 650 Q1700 400 1400 600 Q1100 350 800 550 Q500 350 200 600 Q50 400 0 650Z" fill="#00bcd4" opacity="0.12"/>
+  <path d="M0 500 Q300 250 600 450 Q900 150 1200 400 Q1500 200 1920 450 L1920 700 Q1600 450 1300 650 Q1000 400 700 600 Q400 400 100 650 L0 700Z" fill="#7c4dff" opacity="0.1"/>
+  <!-- Stars -->
+  <circle cx="150" cy="80" r="2" fill="white" opacity="0.4"/>
+  <circle cx="400" cy="150" r="1.5" fill="white" opacity="0.3"/>
+  <circle cx="700" cy="60" r="2" fill="white" opacity="0.35"/>
+  <circle cx="1000" cy="120" r="1" fill="white" opacity="0.25"/>
+  <circle cx="1300" cy="50" r="2.5" fill="white" opacity="0.3"/>
+  <circle cx="1600" cy="100" r="1.5" fill="white" opacity="0.35"/>
+  <circle cx="1800" cy="180" r="2" fill="white" opacity="0.2"/>
+</svg>

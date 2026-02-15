@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#040e18"/>
+  <!-- Ice mountains -->
+  <polygon points="0,800 300,350 600,800" fill="#0d3b5c" opacity="0.3"/>
+  <polygon points="400,800 750,280 1100,800" fill="#0a4a6e" opacity="0.25"/>
+  <polygon points="900,800 1200,320 1500,800" fill="#0d3b5c" opacity="0.3"/>
+  <polygon points="1300,800 1650,260 1920,700" fill="#0a4a6e" opacity="0.25"/>
+  <!-- Ice reflections on water -->
+  <polygon points="0,800 300,1080 600,800" fill="#0d3b5c" opacity="0.12"/>
+  <polygon points="400,800 750,1080 1100,800" fill="#0a4a6e" opacity="0.1"/>
+  <polygon points="900,800 1200,1080 1500,800" fill="#0d3b5c" opacity="0.12"/>
+  <polygon points="1300,800 1650,1080 1920,900" fill="#0a4a6e" opacity="0.1"/>
+  <!-- Northern lights streak -->
+  <path d="M0 200 Q400 120 800 180 Q1200 240 1600 150 Q1800 120 1920 160 L1920 250 Q1600 220 1200 300 Q800 250 400 200 Q200 180 0 280Z" fill="#4dd0e1" opacity="0.08"/>
+  <path d="M0 250 Q500 180 1000 230 Q1500 280 1920 200 L1920 300 Q1500 340 1000 290 Q500 250 0 320Z" fill="#80deea" opacity="0.06"/>
+  <!-- Snow particles -->
+  <circle cx="100" cy="100" r="3" fill="white" opacity="0.15"/>
+  <circle cx="400" cy="200" r="2" fill="white" opacity="0.1"/>
+  <circle cx="700" cy="80" r="2.5" fill="white" opacity="0.12"/>
+  <circle cx="1100" cy="150" r="3" fill="white" opacity="0.1"/>
+  <circle cx="1500" cy="100" r="2" fill="white" opacity="0.15"/>
+  <circle cx="1800" cy="250" r="2.5" fill="white" opacity="0.08"/>
+</svg>

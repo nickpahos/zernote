@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0020"/>
+      <stop offset="30%" stop-color="#1a0a3e"/>
+      <stop offset="55%" stop-color="#6a1b5e"/>
+      <stop offset="75%" stop-color="#d84315"/>
+      <stop offset="100%" stop-color="#ff8f00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <!-- Sun -->
+  <circle cx="960" cy="780" r="120" fill="#ff6d00" opacity="0.4"/>
+  <circle cx="960" cy="780" r="80" fill="#ffab00" opacity="0.3"/>
+  <!-- Cloud silhouettes -->
+  <ellipse cx="300" cy="600" rx="200" ry="40" fill="#1a0033" opacity="0.4"/>
+  <ellipse cx="350" cy="590" rx="120" ry="35" fill="#1a0033" opacity="0.35"/>
+  <ellipse cx="1500" cy="650" rx="250" ry="45" fill="#1a0033" opacity="0.35"/>
+  <ellipse cx="1550" cy="640" rx="150" ry="30" fill="#1a0033" opacity="0.3"/>
+  <!-- Horizon reflection -->
+  <rect x="0" y="820" width="1920" height="260" fill="#ff6d00" opacity="0.08"/>
+  <!-- Sun rays -->
+  <line x1="960" y1="780" x2="500" y2="500" stroke="#ffab00" stroke-width="3" opacity="0.05"/>
+  <line x1="960" y1="780" x2="1400" y2="450" stroke="#ffab00" stroke-width="3" opacity="0.05"/>
+  <line x1="960" y1="780" x2="200" y2="650" stroke="#ff8f00" stroke-width="2" opacity="0.04"/>
+  <line x1="960" y1="780" x2="1700" y2="600" stroke="#ff8f00" stroke-width="2" opacity="0.04"/>
+</svg>

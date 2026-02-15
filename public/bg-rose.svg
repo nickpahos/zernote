@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#0d0608"/>
+  <!-- Abstract rose petals -->
+  <ellipse cx="400" cy="400" rx="250" ry="180" fill="#880e4f" opacity="0.15" transform="rotate(-30 400 400)"/>
+  <ellipse cx="500" cy="350" rx="200" ry="140" fill="#ad1457" opacity="0.12" transform="rotate(15 500 350)"/>
+  <ellipse cx="350" cy="500" rx="180" ry="120" fill="#c2185b" opacity="0.1" transform="rotate(-60 350 500)"/>
+  <ellipse cx="1400" cy="600" rx="280" ry="200" fill="#880e4f" opacity="0.12" transform="rotate(20 1400 600)"/>
+  <ellipse cx="1500" cy="550" rx="220" ry="160" fill="#ad1457" opacity="0.1" transform="rotate(-25 1500 550)"/>
+  <ellipse cx="1350" cy="700" rx="200" ry="130" fill="#c2185b" opacity="0.08" transform="rotate(45 1350 700)"/>
+  <!-- Falling petals -->
+  <ellipse cx="800" cy="200" rx="40" ry="20" fill="#f48fb1" opacity="0.12" transform="rotate(30 800 200)"/>
+  <ellipse cx="1100" cy="350" rx="30" ry="15" fill="#f8bbd0" opacity="0.1" transform="rotate(-20 1100 350)"/>
+  <ellipse cx="600" cy="700" rx="35" ry="18" fill="#f48fb1" opacity="0.08" transform="rotate(50 600 700)"/>
+  <ellipse cx="1700" cy="300" rx="25" ry="12" fill="#f8bbd0" opacity="0.1" transform="rotate(-40 1700 300)"/>
+</svg>

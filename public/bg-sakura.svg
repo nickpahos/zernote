@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#0d060a"/>
+  <!-- Branch silhouettes -->
+  <path d="M-50 200 Q200 180 400 250 Q500 280 600 260 Q700 240 800 270" fill="none" stroke="#3e2723" stroke-width="8" opacity="0.4"/>
+  <path d="M600 260 Q650 220 700 200 Q720 190 730 170" fill="none" stroke="#3e2723" stroke-width="4" opacity="0.35"/>
+  <path d="M400 250 Q420 200 450 180" fill="none" stroke="#3e2723" stroke-width="3" opacity="0.3"/>
+  <path d="M1920 150 Q1700 160 1500 220 Q1400 250 1300 230 Q1200 210 1100 240" fill="none" stroke="#3e2723" stroke-width="7" opacity="0.4"/>
+  <path d="M1300 230 Q1280 190 1260 160" fill="none" stroke="#3e2723" stroke-width="3" opacity="0.3"/>
+  <!-- Cherry blossom clusters - 5-petal flowers -->
+  <g opacity="0.15" transform="translate(350, 220)">
+    <ellipse cx="0" cy="-15" rx="8" ry="15" fill="#f48fb1" transform="rotate(0)"/>
+    <ellipse cx="0" cy="-15" rx="8" ry="15" fill="#f48fb1" transform="rotate(72)"/>
+    <ellipse cx="0" cy="-15" rx="8" ry="15" fill="#f48fb1" transform="rotate(144)"/>
+    <ellipse cx="0" cy="-15" rx="8" ry="15" fill="#f48fb1" transform="rotate(216)"/>
+    <ellipse cx="0" cy="-15" rx="8" ry="15" fill="#f48fb1" transform="rotate(288)"/>
+  </g>
+  <g opacity="0.12" transform="translate(500, 250)">
+    <ellipse cx="0" cy="-12" rx="6" ry="12" fill="#f8bbd0" transform="rotate(15)"/>
+    <ellipse cx="0" cy="-12" rx="6" ry="12" fill="#f8bbd0" transform="rotate(87)"/>
+    <ellipse cx="0" cy="-12" rx="6" ry="12" fill="#f8bbd0" transform="rotate(159)"/>
+    <ellipse cx="0" cy="-12" rx="6" ry="12" fill="#f8bbd0" transform="rotate(231)"/>
+    <ellipse cx="0" cy="-12" rx="6" ry="12" fill="#f8bbd0" transform="rotate(303)"/>
+  </g>
+  <g opacity="0.14" transform="translate(700, 240)">
+    <ellipse cx="0" cy="-14" rx="7" ry="14" fill="#f48fb1" transform="rotate(10)"/>
+    <ellipse cx="0" cy="-14" rx="7" ry="14" fill="#f48fb1" transform="rotate(82)"/>
+    <ellipse cx="0" cy="-14" rx="7" ry="14" fill="#f48fb1" transform="rotate(154)"/>
+    <ellipse cx="0" cy="-14" rx="7" ry="14" fill="#f48fb1" transform="rotate(226)"/>
+    <ellipse cx="0" cy="-14" rx="7" ry="14" fill="#f48fb1" transform="rotate(298)"/>
+  </g>
+  <g opacity="0.13" transform="translate(1200, 210)">
+    <ellipse cx="0" cy="-13" rx="7" ry="13" fill="#f48fb1" transform="rotate(5)"/>
+    <ellipse cx="0" cy="-13" rx="7" ry="13" fill="#f48fb1" transform="rotate(77)"/>
+    <ellipse cx="0" cy="-13" rx="7" ry="13" fill="#f48fb1" transform="rotate(149)"/>
+    <ellipse cx="0" cy="-13" rx="7" ry="13" fill="#f48fb1" transform="rotate(221)"/>
+    <ellipse cx="0" cy="-13" rx="7" ry="13" fill="#f48fb1" transform="rotate(293)"/>
+  </g>
+  <g opacity="0.1" transform="translate(1450, 200)">
+    <ellipse cx="0" cy="-10" rx="5" ry="10" fill="#f8bbd0" transform="rotate(20)"/>
+    <ellipse cx="0" cy="-10" rx="5" ry="10" fill="#f8bbd0" transform="rotate(92)"/>
+    <ellipse cx="0" cy="-10" rx="5" ry="10" fill="#f8bbd0" transform="rotate(164)"/>
+    <ellipse cx="0" cy="-10" rx="5" ry="10" fill="#f8bbd0" transform="rotate(236)"/>
+    <ellipse cx="0" cy="-10" rx="5" ry="10" fill="#f8bbd0" transform="rotate(308)"/>
+  </g>
+  <!-- Falling petals scattered -->
+  <ellipse cx="200" cy="500" rx="8" ry="4" fill="#f8bbd0" opacity="0.1" transform="rotate(45 200 500)"/>
+  <ellipse cx="600" cy="650" rx="6" ry="3" fill="#f48fb1" opacity="0.08" transform="rotate(-30 600 650)"/>
+  <ellipse cx="1000" cy="400" rx="7" ry="3.5" fill="#f8bbd0" opacity="0.09" transform="rotate(60 1000 400)"/>
+  <ellipse cx="1400" cy="550" rx="5" ry="2.5" fill="#f48fb1" opacity="0.07" transform="rotate(-50 1400 550)"/>
+  <ellipse cx="1700" cy="700" rx="8" ry="4" fill="#f8bbd0" opacity="0.08" transform="rotate(25 1700 700)"/>
+  <ellipse cx="400" cy="800" rx="6" ry="3" fill="#f48fb1" opacity="0.06" transform="rotate(-15 400 800)"/>
+  <ellipse cx="900" cy="850" rx="7" ry="3.5" fill="#f8bbd0" opacity="0.07" transform="rotate(40 900 850)"/>
+</svg>

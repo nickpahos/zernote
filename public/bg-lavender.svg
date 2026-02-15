@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#0a080f"/>
+  <!-- Lavender field rows - curved lines receding into distance -->
+  <path d="M0 900 Q480 880 960 900 Q1440 920 1920 900" fill="none" stroke="#7e57c2" stroke-width="3" opacity="0.1"/>
+  <path d="M0 850 Q480 825 960 850 Q1440 875 1920 850" fill="none" stroke="#9575cd" stroke-width="2.5" opacity="0.09"/>
+  <path d="M0 800 Q480 770 960 800 Q1440 830 1920 800" fill="none" stroke="#7e57c2" stroke-width="2" opacity="0.08"/>
+  <path d="M0 750 Q480 715 960 750 Q1440 785 1920 750" fill="none" stroke="#b39ddb" stroke-width="1.5" opacity="0.07"/>
+  <path d="M0 700 Q480 660 960 700 Q1440 740 1920 700" fill="none" stroke="#9575cd" stroke-width="1.5" opacity="0.06"/>
+  <path d="M0 650 Q480 610 960 650 Q1440 690 1920 650" fill="none" stroke="#7e57c2" stroke-width="1" opacity="0.05"/>
+  <path d="M0 600 Q480 560 960 600 Q1440 640 1920 600" fill="none" stroke="#b39ddb" stroke-width="1" opacity="0.04"/>
+  <!-- Lavender sprigs - small vertical strokes along the rows -->
+  <g stroke="#b39ddb" stroke-width="1.5" opacity="0.08">
+    <line x1="100" y1="890" x2="100" y2="870"/>
+    <line x1="200" y1="885" x2="200" y2="865"/>
+    <line x1="300" y1="882" x2="300" y2="862"/>
+    <line x1="500" y1="885" x2="500" y2="865"/>
+    <line x1="700" y1="890" x2="700" y2="870"/>
+    <line x1="900" y1="896" x2="900" y2="876"/>
+    <line x1="1100" y1="902" x2="1100" y2="882"/>
+    <line x1="1300" y1="910" x2="1300" y2="890"/>
+    <line x1="1500" y1="912" x2="1500" y2="892"/>
+    <line x1="1700" y1="908" x2="1700" y2="888"/>
+  </g>
+  <!-- Dreamy sky glow -->
+  <ellipse cx="960" cy="200" rx="600" ry="250" fill="#7e57c2" opacity="0.04"/>
+  <ellipse cx="960" cy="250" rx="400" ry="150" fill="#b39ddb" opacity="0.03"/>
+  <!-- Butterflies -->
+  <g transform="translate(400, 500)" opacity="0.1">
+    <path d="M0 0 Q-15 -15 -5 -25 Q5 -15 0 0" fill="#ce93d8"/>
+    <path d="M0 0 Q15 -15 5 -25 Q-5 -15 0 0" fill="#ce93d8"/>
+  </g>
+  <g transform="translate(1300, 400) scale(0.8)" opacity="0.08">
+    <path d="M0 0 Q-15 -15 -5 -25 Q5 -15 0 0" fill="#e1bee7"/>
+    <path d="M0 0 Q15 -15 5 -25 Q-5 -15 0 0" fill="#e1bee7"/>
+  </g>
+  <g transform="translate(800, 350) scale(0.6)" opacity="0.06">
+    <path d="M0 0 Q-15 -15 -5 -25 Q5 -15 0 0" fill="#ce93d8"/>
+    <path d="M0 0 Q15 -15 5 -25 Q-5 -15 0 0" fill="#ce93d8"/>
+  </g>
+</svg>

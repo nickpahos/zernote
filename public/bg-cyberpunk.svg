@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#05000d"/>
+  <!-- Perspective grid floor -->
+  <line x1="960" y1="400" x2="0" y2="1080" stroke="#ff00ff" stroke-width="1" opacity="0.08"/>
+  <line x1="960" y1="400" x2="240" y2="1080" stroke="#ff00ff" stroke-width="1" opacity="0.08"/>
+  <line x1="960" y1="400" x2="480" y2="1080" stroke="#ff00ff" stroke-width="1" opacity="0.08"/>
+  <line x1="960" y1="400" x2="720" y2="1080" stroke="#ff00ff" stroke-width="1" opacity="0.08"/>
+  <line x1="960" y1="400" x2="960" y2="1080" stroke="#ff00ff" stroke-width="1" opacity="0.08"/>
+  <line x1="960" y1="400" x2="1200" y2="1080" stroke="#ff00ff" stroke-width="1" opacity="0.08"/>
+  <line x1="960" y1="400" x2="1440" y2="1080" stroke="#ff00ff" stroke-width="1" opacity="0.08"/>
+  <line x1="960" y1="400" x2="1680" y2="1080" stroke="#ff00ff" stroke-width="1" opacity="0.08"/>
+  <line x1="960" y1="400" x2="1920" y2="1080" stroke="#ff00ff" stroke-width="1" opacity="0.08"/>
+  <!-- Horizontal grid lines -->
+  <line x1="300" y1="600" x2="1620" y2="600" stroke="#00ffff" stroke-width="0.5" opacity="0.06"/>
+  <line x1="150" y1="700" x2="1770" y2="700" stroke="#00ffff" stroke-width="0.5" opacity="0.06"/>
+  <line x1="50" y1="800" x2="1870" y2="800" stroke="#00ffff" stroke-width="0.5" opacity="0.06"/>
+  <line x1="0" y1="900" x2="1920" y2="900" stroke="#00ffff" stroke-width="0.5" opacity="0.06"/>
+  <line x1="0" y1="1000" x2="1920" y2="1000" stroke="#00ffff" stroke-width="0.5" opacity="0.06"/>
+  <!-- Neon city silhouette -->
+  <path d="M0 380 L0 400 L100 400 L100 350 L120 350 L120 400 L200 400 L200 320 L230 320 L230 280 L250 280 L250 400 L400 400 L400 360 L430 360 L430 300 L450 300 L450 400 L600 400 L600 340 L620 340 L620 400 L750 400 L750 250 L780 250 L780 200 L800 200 L800 400 L900 400 L900 300 L940 300 L940 250 L960 250 L960 400 L1060 400 L1060 280 L1080 280 L1080 320 L1100 320 L1100 400 L1250 400 L1250 310 L1280 310 L1280 260 L1300 260 L1300 400 L1400 400 L1400 350 L1420 350 L1420 400 L1550 400 L1550 290 L1580 290 L1580 400 L1700 400 L1700 330 L1730 330 L1730 370 L1750 370 L1750 400 L1920 400 L1920 380" fill="none" stroke="#7c4dff" stroke-width="2" opacity="0.15"/>
+  <!-- Neon signs -->
+  <rect x="770" y="210" width="40" height="20" rx="2" fill="#ff00ff" opacity="0.12"/>
+  <rect x="1270" y="270" width="35" height="15" rx="2" fill="#00ffff" opacity="0.1"/>
+  <rect x="930" y="260" width="30" height="12" rx="2" fill="#ff00ff" opacity="0.08"/>
+  <!-- Sun/moon -->
+  <circle cx="960" cy="200" r="80" fill="none" stroke="#ff00ff" stroke-width="2" opacity="0.1"/>
+  <line x1="860" y1="200" x2="1060" y2="200" stroke="#05000d" stroke-width="10"/>
+  <line x1="870" y1="220" x2="1050" y2="220" stroke="#05000d" stroke-width="10"/>
+  <line x1="880" y1="240" x2="1040" y2="240" stroke="#05000d" stroke-width="10"/>
+  <line x1="890" y1="260" x2="1030" y2="260" stroke="#05000d" stroke-width="10"/>
+</svg>

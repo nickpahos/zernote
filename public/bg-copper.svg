@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#0a0806"/>
+  <!-- Hammered copper texture - overlapping circles -->
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#bf6830" stroke-width="1" opacity="0.08"/>
+  <circle cx="400" cy="300" r="180" fill="none" stroke="#8d4e2a" stroke-width="1" opacity="0.06"/>
+  <circle cx="650" cy="150" r="120" fill="none" stroke="#bf6830" stroke-width="1" opacity="0.07"/>
+  <circle cx="900" cy="350" r="200" fill="none" stroke="#d4845a" stroke-width="1" opacity="0.05"/>
+  <circle cx="1150" cy="200" r="160" fill="none" stroke="#8d4e2a" stroke-width="1" opacity="0.08"/>
+  <circle cx="1400" cy="300" r="140" fill="none" stroke="#bf6830" stroke-width="1" opacity="0.06"/>
+  <circle cx="1700" cy="200" r="180" fill="none" stroke="#d4845a" stroke-width="1" opacity="0.07"/>
+  <circle cx="300" cy="550" r="170" fill="none" stroke="#bf6830" stroke-width="1" opacity="0.06"/>
+  <circle cx="600" cy="500" r="130" fill="none" stroke="#8d4e2a" stroke-width="1" opacity="0.08"/>
+  <circle cx="850" cy="600" r="190" fill="none" stroke="#d4845a" stroke-width="1" opacity="0.05"/>
+  <circle cx="1100" cy="550" r="150" fill="none" stroke="#bf6830" stroke-width="1" opacity="0.07"/>
+  <circle cx="1350" cy="650" r="160" fill="none" stroke="#8d4e2a" stroke-width="1" opacity="0.06"/>
+  <circle cx="1600" cy="500" r="140" fill="none" stroke="#bf6830" stroke-width="1" opacity="0.08"/>
+  <circle cx="200" cy="800" r="160" fill="none" stroke="#d4845a" stroke-width="1" opacity="0.06"/>
+  <circle cx="500" cy="850" r="180" fill="none" stroke="#bf6830" stroke-width="1" opacity="0.05"/>
+  <circle cx="800" cy="900" r="130" fill="none" stroke="#8d4e2a" stroke-width="1" opacity="0.07"/>
+  <circle cx="1100" cy="850" r="170" fill="none" stroke="#bf6830" stroke-width="1" opacity="0.06"/>
+  <circle cx="1400" cy="900" r="150" fill="none" stroke="#d4845a" stroke-width="1" opacity="0.08"/>
+  <circle cx="1700" cy="800" r="190" fill="none" stroke="#8d4e2a" stroke-width="1" opacity="0.05"/>
+  <!-- Patina spots -->
+  <circle cx="350" cy="400" r="60" fill="#26a69a" opacity="0.05"/>
+  <circle cx="1200" cy="700" r="80" fill="#2e7d6e" opacity="0.04"/>
+  <circle cx="800" cy="200" r="50" fill="#26a69a" opacity="0.03"/>
+</svg>

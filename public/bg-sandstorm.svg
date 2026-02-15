@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#0f0c07"/>
+  <!-- Topographic contour lines -->
+  <g fill="none" stroke-width="1" opacity="0.08">
+    <path d="M200 300 Q400 250 600 320 Q800 400 1000 350 Q1200 300 1400 370 Q1600 440 1800 380" stroke="#d7ccc8"/>
+    <path d="M150 350 Q350 300 550 370 Q750 450 950 400 Q1150 350 1350 420 Q1550 490 1800 430" stroke="#bcaaa4"/>
+    <path d="M100 400 Q300 350 500 420 Q700 500 900 450 Q1100 400 1300 470 Q1500 540 1750 480" stroke="#a1887f"/>
+    <path d="M80 450 Q280 400 480 470 Q680 550 880 500 Q1080 450 1280 520 Q1480 590 1720 530" stroke="#d7ccc8"/>
+    <path d="M50 500 Q250 450 450 520 Q650 600 850 550 Q1050 500 1250 570 Q1450 640 1700 580" stroke="#bcaaa4"/>
+    <path d="M100 560 Q300 510 500 580 Q700 660 900 610 Q1100 560 1300 630 Q1500 700 1750 640" stroke="#a1887f"/>
+    <path d="M150 620 Q350 570 550 640 Q750 720 950 670 Q1150 620 1350 690 Q1550 760 1800 700" stroke="#d7ccc8"/>
+    <path d="M100 680 Q300 630 500 700 Q700 780 900 730 Q1100 680 1300 750 Q1500 820 1750 760" stroke="#bcaaa4"/>
+    <path d="M80 740 Q280 690 480 760 Q680 840 880 790 Q1080 740 1280 810 Q1480 880 1720 820" stroke="#a1887f"/>
+    <path d="M50 800 Q250 750 450 820 Q650 900 850 850 Q1050 800 1250 870 Q1450 940 1700 880" stroke="#d7ccc8"/>
+  </g>
+  <!-- Sand dune silhouettes -->
+  <path d="M0 850 Q300 780 600 830 Q900 880 1200 800 Q1500 720 1920 810 L1920 1080 L0 1080Z" fill="#1a150d" opacity="0.5"/>
+  <path d="M0 900 Q400 840 800 890 Q1200 940 1600 870 Q1800 850 1920 880 L1920 1080 L0 1080Z" fill="#15100a" opacity="0.4"/>
+  <!-- Dust particles -->
+  <circle cx="300" cy="200" r="2" fill="#d7ccc8" opacity="0.08"/>
+  <circle cx="700" cy="150" r="3" fill="#bcaaa4" opacity="0.06"/>
+  <circle cx="1100" cy="250" r="2" fill="#d7ccc8" opacity="0.07"/>
+  <circle cx="1500" cy="180" r="2.5" fill="#bcaaa4" opacity="0.05"/>
+  <circle cx="400" cy="500" r="1.5" fill="#d7ccc8" opacity="0.06"/>
+  <circle cx="900" cy="450" r="2" fill="#bcaaa4" opacity="0.04"/>
+</svg>

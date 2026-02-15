@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#03000a"/>
+  <!-- Nebula gas clouds - large organic shapes -->
+  <path d="M200 200 Q400 100 600 300 Q700 500 500 600 Q300 700 200 500 Q100 350 200 200Z" fill="#7b1fa2" opacity="0.2"/>
+  <path d="M800 100 Q1100 50 1200 300 Q1300 500 1100 600 Q900 650 800 400 Q750 200 800 100Z" fill="#4a148c" opacity="0.15"/>
+  <path d="M1300 300 Q1500 150 1700 350 Q1800 550 1600 650 Q1400 700 1300 500 Q1250 380 1300 300Z" fill="#6a1b9a" opacity="0.18"/>
+  <path d="M400 500 Q600 450 750 600 Q800 800 600 900 Q400 950 300 750 Q250 600 400 500Z" fill="#e040fb" opacity="0.08"/>
+  <path d="M1000 450 Q1200 400 1350 550 Q1400 750 1200 850 Q1000 880 950 700 Q920 550 1000 450Z" fill="#00bcd4" opacity="0.07"/>
+  <!-- Star clusters -->
+  <circle cx="300" cy="300" r="2" fill="white" opacity="0.5"/>
+  <circle cx="310" cy="280" r="1.5" fill="white" opacity="0.4"/>
+  <circle cx="320" cy="310" r="1" fill="white" opacity="0.3"/>
+  <circle cx="900" cy="250" r="2" fill="white" opacity="0.45"/>
+  <circle cx="915" cy="240" r="1.5" fill="white" opacity="0.35"/>
+  <circle cx="1500" cy="400" r="2.5" fill="#e1bee7" opacity="0.4"/>
+  <circle cx="1520" cy="390" r="1" fill="white" opacity="0.3"/>
+  <circle cx="600" cy="150" r="1.5" fill="white" opacity="0.35"/>
+  <circle cx="1200" cy="180" r="2" fill="white" opacity="0.3"/>
+  <circle cx="1700" cy="200" r="1.5" fill="white" opacity="0.4"/>
+</svg>
